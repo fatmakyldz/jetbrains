@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "svk4kUiaU5k=",
+  "success": true,
+  "projectFilePath": "/Users/fatmaakyildiz/jetbrains-ai-demo/Demo.Core/Demo.Core.csproj",
+  "expectedPackageFiles": [
+    "/Users/fatmaakyildiz/.nuget/packages/microsoft.netcore.app.ref/8.0.12/microsoft.netcore.app.ref.8.0.12.nupkg.sha512",
+    "/Users/fatmaakyildiz/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.12/microsoft.aspnetcore.app.ref.8.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}
